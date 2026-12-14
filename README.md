@@ -2,7 +2,7 @@
 
 Application full stack de consultation et de gestion des offres de stage.
 
-**Étudiant(e) :** Ait Azzhra Hiba
+**Étudiante :** Ait Azzhra Hiba
 
 ## Architecture
 
