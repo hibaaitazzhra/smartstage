@@ -2,7 +2,7 @@
 
 Application full stack de consultation et de gestion des offres de stage (TP intégrateur M117 – EST Béni Mellal, Bachelor 2IADS).
 
-**Étudiant(e) :** NOM Prénom  Ait Azzhra Hiba
+**Étudiante :**   Ait Azzhra Hiba
 
 ## Architecture
 
