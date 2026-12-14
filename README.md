@@ -1,6 +1,6 @@
 # SmartStage
 
-Application full stack de consultation et de gestion des offres de stage (TP intégrateur M117 – EST Béni Mellal, Bachelor 2IADS).
+Application full stack de consultation et de gestion des offres de stage .
 
 **Étudiante :**   Ait Azzhra Hiba
 
