@@ -54,18 +54,3 @@ Mettre `VITE_USE_MOCK=true` dans `.env` pour utiliser les données simulées san
 | PATCH | /stages/:id | Modification |
 | DELETE | /stages/:id | Suppression |
 
-## Captures d'écran
-
-
-### Liste des offres
-![Liste des offres](docs/screenshots/liste.png)
-
-### Détails d'une offre
-![Détails](docs/screenshots/details.png)
-
-### Formulaire d'ajout
-![Formulaire](docs/screenshots/formulaire.png)
-
-### Base de données (phpMyAdmin)
-![phpMyAdmin](docs/screenshots/phpmyadmin.png)
-
