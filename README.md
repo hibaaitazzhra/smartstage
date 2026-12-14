@@ -2,7 +2,7 @@
 
 Application full stack de consultation et de gestion des offres de stage (TP intégrateur M117 – EST Béni Mellal, Bachelor 2IADS).
 
-**Étudiant(e) :** NOM Prénom  <!-- à compléter -->
+**Étudiant(e) :** NOM Prénom  Ait Azzhra Hiba
 
 ## Architecture
 
@@ -55,4 +55,4 @@ Mettre `VITE_USE_MOCK=true` dans `.env` pour utiliser les données simulées san
 | DELETE | /stages/:id | Suppression |
 
 ## Captures d'écran
-Ajouter ici les captures dans `docs/` (liste, détails, formulaire, Postman, phpMyAdmin).
+
