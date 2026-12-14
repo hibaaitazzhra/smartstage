@@ -1,8 +1,8 @@
 # SmartStage
 
-Application full stack de consultation et de gestion des offres de stage .
+Application full stack de consultation et de gestion des offres de stage.
 
-**Étudiante :**   Ait Azzhra Hiba
+**Étudiant(e) :** Ait Azzhra Hiba
 
 ## Architecture
 
@@ -22,14 +22,14 @@ flowchart LR
 
 ### 1. Base de données
 1. Démarrer Apache et MySQL dans XAMPP.
-2. Dans phpMyAdmin, créer une base **vide** nommée `smartstage` (aucune table manuelle).
+2. Dans phpMyAdmin, créer une base **vide** nommée `smartstage`.
 
 ### 2. Backend (http://localhost:3000)
 ```bash
 cd backend
-cp .env.example .env        # adapter DATABASE_URL si besoin
+cp .env.example .env
 pnpm install
-pnpm prisma migrate dev --name init   # ou : pnpm prisma db push
+pnpm prisma db push
 pnpm prisma generate
 pnpm start:dev
 ```
@@ -54,3 +54,16 @@ Mettre `VITE_USE_MOCK=true` dans `.env` pour utiliser les données simulées san
 | PATCH | /stages/:id | Modification |
 | DELETE | /stages/:id | Suppression |
 
+## Captures d'écran
+
+### Liste des offres
+![Liste des offres](docs/screenshots/liste.png)
+
+### Détails d'une offre
+![Détails](docs/screenshots/details.png)
+
+### Formulaire d'ajout
+![Formulaire](docs/screenshots/formulaire.png)
+
+### Base de données (phpMyAdmin)
+![phpMyAdmin](docs/screenshots/phpmyadmin.png)
